@@ -45,7 +45,7 @@ ML-Model/
 #### Option 1: Using `uv` (Recommended)
 
 ```bash
-git clone <your-repo-url>
+git clone https://github.com/dineshraja-dr/Ml-Model.git
 cd ML-Model
 uv sync
 ```
@@ -53,7 +53,7 @@ uv sync
 #### Option 2: Using `venv` + `pip`
 
 ```bash
-git clone <your-repo-url>
+git clone https://github.com/dineshraja-dr/Ml-Model.git
 cd ML-Model
 python -m venv .venv
 ```
