@@ -156,7 +156,4 @@ Invoke-RestMethod -Uri "http://127.0.0.1:8000/predict" `
   -Body '{"variance": 2.3, "skewness": 6.7, "curtosis": -1.2, "entropy": 0.45}'
 ```
 
-## License
-
-This project is licensed under the MIT License — see [LICENSE](LICENSE) for details.
 
